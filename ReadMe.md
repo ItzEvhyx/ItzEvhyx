@@ -1,103 +1,107 @@
 <div align="center">
-    <img src="https://i.postimg.cc/jdSbGvJy/github-banner.png" width="100%" alt="Banner"/>
-  </a>
+<picture><img src="./assets/profile/banners/manga.webp" width="100%" alt="Yhvhan Suba, aspiring full-stack and cross-platform developer"></picture>
 </div>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/yhvhan-suba-4b985339b/"><img src="./assets/profile/contacts/manga-linkedin.png" width="121" alt="LinkedIn"></a>
+  <a href="mailto:subayhvhan@gmail.com"><img src="./assets/profile/contacts/manga-gmail.png" width="121" alt="Gmail"></a>
+  <a href="https://chromewebstore.google.com/detail/bettermarks/dempioaoedddahedbfhfjhnkkhdjblkm"><img src="./assets/profile/contacts/manga-bettermarks.png" width="121" alt="BetterMarks"></a>
+  <a href="https://drive.google.com/file/d/1cwmNJFv7PykU-w8wtG1oVwg3Lu8Aa3EB/view?usp=sharing"><img src="./assets/profile/contacts/manga-resume.png" width="121" alt="Resume"></a>
+  <a href="https://www.syncra.codes/"><img src="./assets/profile/contacts/manga-syncra.png" width="121" alt="Syncra"></a>
+  <a href="https://trythocci.app/"><img src="./assets/profile/contacts/manga-thocci.png" width="121" alt="Thocci"></a>
+</p>
 
-<br/>
-
-<a href="https://www.linkedin.com/in/yhvhan-suba-4b985339b/" target="_blank">
-  <img src="https://i.postimg.cc/brgsqTPM/linkedin-btn.png" width="150" style="border-radius:12px;" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:subayhvhan@gmail.com" target="_blank">
-  <img src="https://i.postimg.cc/3N1d3Bhc/gmail-btn.png" width="150" style="border-radius:12px;" alt="Gmail"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://chromewebstore.google.com/detail/bettermarks/dempioaoedddahedbfhfjhnkkhdjblkm" target="_blank">
-  <img src="https://i.postimg.cc/90brcp2K/bettermarks-btn.png" width="150" style="border-radius:12px;" alt="BetterMarks"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://drive.google.com/file/d/1cwmNJFv7PykU-w8wtG1oVwg3Lu8Aa3EB/view?usp=sharing" target="_blank">
-  <img src="https://i.postimg.cc/4yPmX5G0/resume-btn.png" width="150" style="border-radius:12px;" alt="Resume"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.syncra.codes/" target="_blank">
-  <img src="https://i.postimg.cc/rsjKqJTv/syncra-btn.png" width="150" style="border-radius:12px;" alt="Syncra"/>
-</a>
-
-</div>
-
-<br/>
-
----
-
-<h2 align="center">⫘⫘⫘🎧About Me✩⫘⫘⫘</h2>
-
-<br/>
+<h2 align="center">About me</h2>
 
 <table>
 <tr>
-<td width="30%" align="center">
-  <img src="https://i.postimg.cc/prLnh7sW/syncra-logo.png" width="100%"/>
-</td>
-<td width="70%">
-
-### Aspiring Fullstack Developer | Cross Platform Developer 👋
-
-Greetings! My name is Yhvhan Suba, I am an undergraduate student based on Manila Philippines and I am deeply passionate and thrilled about many things like literature, graphic design and specially Tech!
-
-Tech is no longer a means of a career for me but a hobby that I explore and expand on a daily basis. From developing software solutions across different platforms like Mobile, Desktop, and Web applications, my horizons go way beyond that and also explore embedded systems and IOTs to make further innovate my daily life.
-
-Keep in touch with me through my following socials!
-
+<td align="center" width="20%"><picture><img src="./assets/profile/syncra-mark.webp" width="118" alt="Syncra logo"></picture></td>
+<td>
+<h3>Aspiring Fullstack Developer | Cross Platform Developer 👋</h3>
+<p>Greetings! My name is Yhvhan Suba, I am an undergraduate student based on Manila Philippines and I am deeply passionate and thrilled about many things like literature, graphic design and specially Tech!</p>
+<p>Tech is no longer a means of a career for me but a hobby that I explore and expand on a daily basis. From developing software solutions across different platforms like Mobile, Desktop, and Web applications, my horizons go way beyond that and also explore embedded systems and IOTs to make further innovate my daily life.</p>
+<p>Keep in touch with me through my following socials!</p>
 </td>
 </tr>
 </table>
 
+<h2 align="center">My usual stack</h2>
 
-<br/>
+<details name="stack" open>
+<summary><strong>View all</strong></summary>
 
----
+<table aria-label="All technologies" tabindex="0">
+<tr>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/react.svg" width="25" alt=""></picture><br><strong>React</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/typescript.svg" width="25" alt=""></picture><br><strong>TypeScript</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/express.svg" width="25" alt=""></picture><br><strong>Express</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/nodejs.svg" width="25" alt=""></picture><br><strong>Node.js</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/nextjs.svg" width="25" alt=""></picture><br><strong>Next.js</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/firebase.svg" width="25" alt=""></picture><br><strong>Firebase</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/supabase.svg" width="25" alt=""></picture><br><strong>Supabase</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/googlecloud.svg" width="25" alt=""></picture><br><strong>Google&nbsp;Cloud<br>Platform</strong></td>
+</tr>
+<tr>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/linux.svg" width="25" alt=""></picture><br><strong>Linux</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/bash.svg" width="25" alt=""></picture><br><strong>Bash</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/flutter.svg" width="25" alt=""></picture><br><strong>Flutter</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/rust.svg" width="25" alt=""></picture><br><strong>Rust</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/fastapi.svg" width="25" alt=""></picture><br><strong>FastAPI</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/tauri.svg" width="25" alt=""></picture><br><strong>Tauri</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/kotlin.svg" width="25" alt=""></picture><br><strong>Kotlin</strong></td>
+  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/python.svg" width="25" alt=""></picture><br><strong>Python</strong></td>
+</tr>
+</table>
 
-<h2 align="center"> ـــــــــــــــــــــــﮩ٨ـMy usual stack💻ــــــــــــــــ ⫘⫘⫘</h2>
+</details>
+
+<details name="stack">
+<summary><strong>View one by one</strong></summary>
+
+<p>Scroll horizontally to browse the cards.</p>
+<table aria-label="Technology cards" tabindex="0">
+<tr>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/react.svg" width="34" alt=""></picture><br><code>&nbsp;React&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/typescript.svg" width="34" alt=""></picture><br><code>&nbsp;TypeScript&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/express.svg" width="34" alt=""></picture><br><code>&nbsp;Express&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/nodejs.svg" width="34" alt=""></picture><br><code>&nbsp;Node.js&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/nextjs.svg" width="34" alt=""></picture><br><code>&nbsp;Next.js&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/firebase.svg" width="34" alt=""></picture><br><code>&nbsp;Firebase&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/supabase.svg" width="34" alt=""></picture><br><code>&nbsp;Supabase&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/googlecloud.svg" width="34" alt=""></picture><br><code>&nbsp;Google Cloud<br>Platform&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/linux.svg" width="34" alt=""></picture><br><code>&nbsp;Linux&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/bash.svg" width="34" alt=""></picture><br><code>&nbsp;Bash&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/flutter.svg" width="34" alt=""></picture><br><code>&nbsp;Flutter&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/rust.svg" width="34" alt=""></picture><br><code>&nbsp;Rust&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/fastapi.svg" width="34" alt=""></picture><br><code>&nbsp;FastAPI&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/tauri.svg" width="34" alt=""></picture><br><code>&nbsp;Tauri&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/kotlin.svg" width="34" alt=""></picture><br><code>&nbsp;Kotlin&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/python.svg" width="34" alt=""></picture><br><code>&nbsp;Python&nbsp;</code></td>
+</tr>
+</table>
+
+</details>
+
+<h2 align="center">Featured work</h2>
+
+<p align="center">
+  <a href="https://ambag-plus.vercel.app/landing_page"><img src="./assets/profile/work/ambag.webp" width="256" alt="Ambag+"></a>
+  <a href="https://chromewebstore.google.com/detail/bettermarks/dempioaoedddahedbfhfjhnkkhdjblkm"><img src="./assets/profile/work/bettermarks.webp" width="256" alt="BetterMarks"></a>
+  <a href="https://omoide-cam.vercel.app/"><img src="./assets/profile/work/omoide.webp" width="256" alt="Omoide Cam"></a>
+</p>
+<p align="center">
+  <a href="https://roastmy-resume-one.vercel.app/"><img src="./assets/profile/work/roastmyresume.webp" width="256" alt="RoastMyResume"></a>
+  <a href="https://trythocci.app/"><img src="./assets/profile/work/thocci.webp" width="256" alt="Thocci"></a>
+</p>
+
+<h2 align="center">My contributions</h2>
+
+<p align="center">
+  <picture><img src="https://ghchart.rshah.org/427d70/ItzEvhyx" width="100%" alt="ItzEvhyx GitHub contributions over the last year"></picture>
+</p>
+
+[View contribution history on GitHub](https://github.com/ItzEvhyx#contribution-graph)
 
 <div align="center">
-    <img src="https://i.postimg.cc/02pFVBnv/techstack-banner.png" width="100%" alt="Banner"/>
-  </a>
+<picture><img src="./assets/profile/banners/manga-footer.webp" width="100%" alt=""></picture>
 </div>
-
-<br/>
-
-<div align="center">
-
-<h2 align="center"> ( -_•)╦̵̵̿╤─ــــــــــــMy Featured Works💼ــــــــــــــــ</h2>
-<br/>
-<div align="center">
-<a href="https://ambag-plus.vercel.app/landing_page" target="_blank">
-  <img src="https://i.postimg.cc/9fjfvK5B/ambagplus-link.png" width="250" style="border-radius:12px;" alt="Ambag+"/>
-</a>
-&nbsp;
-<a href="https://chromewebstore.google.com/detail/bettermarks/dempioaoedddahedbfhfjhnkkhdjblkm" target="_blank">
-  <img src="https://i.postimg.cc/5tMtZTd3/bettermarks-link.png" width="250" style="border-radius:12px;" alt="BetterMarks"/>
-</a>
-&nbsp;
-<a href="https://omoide-cam.vercel.app/" target="_blank">
-  <img src="https://i.postimg.cc/PqkqB9sy/omoidecam-link.png" width="250" style="border-radius:12px;" alt="Omoide Cam"/>
-</a>
-</div>
-
-<div align="center">
-
-  <h2 align="center"> (ᵕ—ᴗ—) My Contributions (Tamad)</h2>
-    <img src="https://i.postimg.cc/d37BzLGv/contribution-linechart.png" alt="Contribution Graph" width="100%"/>
-</div>
-
-
-<br>
-<div align="center">
-    <img src="https://i.postimg.cc/B6PpzjxN/footer-img-(2).png" alt="Contribution Graph" width="100%"/>
-</div>
-</br>
-
