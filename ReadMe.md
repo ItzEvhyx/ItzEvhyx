@@ -3,12 +3,12 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yhvhan-suba-4b985339b/"><img src="./assets/profile/contacts/manga-linkedin.png" width="137" alt="LinkedIn"></a>
-  <a href="mailto:subayhvhan@gmail.com"><img src="./assets/profile/contacts/manga-gmail.png" width="137" alt="Gmail"></a>
-  <a href="https://chromewebstore.google.com/detail/bettermarks/dempioaoedddahedbfhfjhnkkhdjblkm"><img src="./assets/profile/contacts/manga-bettermarks.png" width="137" alt="BetterMarks"></a>
-  <a href="https://drive.google.com/file/d/1cwmNJFv7PykU-w8wtG1oVwg3Lu8Aa3EB/view?usp=sharing"><img src="./assets/profile/contacts/manga-resume.png" width="137" alt="Resume"></a>
-  <a href="https://www.syncra.codes/"><img src="./assets/profile/contacts/manga-syncra.png" width="137" alt="Syncra"></a>
-  <a href="https://trythocci.app/"><img src="./assets/profile/contacts/manga-thocci.png" width="137" alt="Thocci"></a>
+  <a href="https://www.linkedin.com/in/yhvhan-suba-4b985339b/"><img src="./assets/profile/contacts/monochrome-linkedin.png" width="137" alt="LinkedIn"></a>
+  <a href="mailto:subayhvhan@gmail.com"><img src="./assets/profile/contacts/monochrome-gmail.png" width="137" alt="Gmail"></a>
+  <a href="https://chromewebstore.google.com/detail/bettermarks/dempioaoedddahedbfhfjhnkkhdjblkm"><img src="./assets/profile/contacts/monochrome-bettermarks.png" width="137" alt="BetterMarks"></a>
+  <a href="https://drive.google.com/file/d/1cwmNJFv7PykU-w8wtG1oVwg3Lu8Aa3EB/view?usp=sharing"><img src="./assets/profile/contacts/monochrome-resume.png" width="137" alt="Resume"></a>
+  <a href="https://www.syncra.codes/"><img src="./assets/profile/contacts/monochrome-syncra.png" width="137" alt="Syncra"></a>
+  <a href="https://trythocci.app/"><img src="./assets/profile/contacts/monochrome-thocci.png" width="137" alt="Thocci"></a>
 </p>
 
 <h2 align="center">About me</h2>
