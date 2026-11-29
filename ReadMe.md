@@ -3,12 +3,12 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yhvhan-suba-4b985339b/"><img src="./assets/profile/contacts/manga-linkedin.png" width="121" alt="LinkedIn"></a>
-  <a href="mailto:subayhvhan@gmail.com"><img src="./assets/profile/contacts/manga-gmail.png" width="121" alt="Gmail"></a>
-  <a href="https://chromewebstore.google.com/detail/bettermarks/dempioaoedddahedbfhfjhnkkhdjblkm"><img src="./assets/profile/contacts/manga-bettermarks.png" width="121" alt="BetterMarks"></a>
-  <a href="https://drive.google.com/file/d/1cwmNJFv7PykU-w8wtG1oVwg3Lu8Aa3EB/view?usp=sharing"><img src="./assets/profile/contacts/manga-resume.png" width="121" alt="Resume"></a>
-  <a href="https://www.syncra.codes/"><img src="./assets/profile/contacts/manga-syncra.png" width="121" alt="Syncra"></a>
-  <a href="https://trythocci.app/"><img src="./assets/profile/contacts/manga-thocci.png" width="121" alt="Thocci"></a>
+  <a href="https://www.linkedin.com/in/yhvhan-suba-4b985339b/"><img src="./assets/profile/contacts/manga-linkedin.png" width="137" alt="LinkedIn"></a>
+  <a href="mailto:subayhvhan@gmail.com"><img src="./assets/profile/contacts/manga-gmail.png" width="137" alt="Gmail"></a>
+  <a href="https://chromewebstore.google.com/detail/bettermarks/dempioaoedddahedbfhfjhnkkhdjblkm"><img src="./assets/profile/contacts/manga-bettermarks.png" width="137" alt="BetterMarks"></a>
+  <a href="https://drive.google.com/file/d/1cwmNJFv7PykU-w8wtG1oVwg3Lu8Aa3EB/view?usp=sharing"><img src="./assets/profile/contacts/manga-resume.png" width="137" alt="Resume"></a>
+  <a href="https://www.syncra.codes/"><img src="./assets/profile/contacts/manga-syncra.png" width="137" alt="Syncra"></a>
+  <a href="https://trythocci.app/"><img src="./assets/profile/contacts/manga-thocci.png" width="137" alt="Thocci"></a>
 </p>
 
 <h2 align="center">About me</h2>
@@ -30,26 +30,26 @@
 <details name="stack" open>
 <summary><strong>View all</strong></summary>
 
-<table aria-label="All technologies" tabindex="0">
+<table aria-label="All technologies" width="100%" tabindex="0">
 <tr>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/react.svg" width="25" alt=""></picture><br><strong>React</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/typescript.svg" width="25" alt=""></picture><br><strong>TypeScript</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/express.svg" width="25" alt=""></picture><br><strong>Express</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/nodejs.svg" width="25" alt=""></picture><br><strong>Node.js</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/nextjs.svg" width="25" alt=""></picture><br><strong>Next.js</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/firebase.svg" width="25" alt=""></picture><br><strong>Firebase</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/supabase.svg" width="25" alt=""></picture><br><strong>Supabase</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/googlecloud.svg" width="25" alt=""></picture><br><strong>Google&nbsp;Cloud<br>Platform</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/react.svg" width="54" alt=""></picture><br><strong>React</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/typescript.svg" width="54" alt=""></picture><br><strong>TypeScript</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/express.svg" width="54" alt=""></picture><br><strong>Express</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/nodejs.svg" width="54" alt=""></picture><br><strong>Node.js</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/nextjs.svg" width="54" alt=""></picture><br><strong>Next.js</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/firebase.svg" width="54" alt=""></picture><br><strong>Firebase</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/supabase.svg" width="54" alt=""></picture><br><strong>Supabase</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/googlecloud.svg" width="54" alt=""></picture><br><strong>Google&nbsp;Cloud<br>Platform</strong></td>
 </tr>
 <tr>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/linux.svg" width="25" alt=""></picture><br><strong>Linux</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/bash.svg" width="25" alt=""></picture><br><strong>Bash</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/flutter.svg" width="25" alt=""></picture><br><strong>Flutter</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/rust.svg" width="25" alt=""></picture><br><strong>Rust</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/fastapi.svg" width="25" alt=""></picture><br><strong>FastAPI</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/tauri.svg" width="25" alt=""></picture><br><strong>Tauri</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/kotlin.svg" width="25" alt=""></picture><br><strong>Kotlin</strong></td>
-  <td align="center" width="73" height="86"><picture><img src="./assets/profile/stack/python.svg" width="25" alt=""></picture><br><strong>Python</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/linux.svg" width="54" alt=""></picture><br><strong>Linux</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/bash.svg" width="54" alt=""></picture><br><strong>Bash</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/flutter.svg" width="54" alt=""></picture><br><strong>Flutter</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/rust.svg" width="54" alt=""></picture><br><strong>Rust</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/fastapi.svg" width="54" alt=""></picture><br><strong>FastAPI</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/tauri.svg" width="54" alt=""></picture><br><strong>Tauri</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/kotlin.svg" width="54" alt=""></picture><br><strong>Kotlin</strong></td>
+  <td align="center" width="104" height="116"><picture><img src="./assets/profile/stack/mono/python.svg" width="54" alt=""></picture><br><strong>Python</strong></td>
 </tr>
 </table>
 
@@ -61,22 +61,22 @@
 <p>Scroll horizontally to browse the cards.</p>
 <table aria-label="Technology cards" tabindex="0">
 <tr>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/react.svg" width="34" alt=""></picture><br><code>&nbsp;React&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/typescript.svg" width="34" alt=""></picture><br><code>&nbsp;TypeScript&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/express.svg" width="34" alt=""></picture><br><code>&nbsp;Express&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/nodejs.svg" width="34" alt=""></picture><br><code>&nbsp;Node.js&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/nextjs.svg" width="34" alt=""></picture><br><code>&nbsp;Next.js&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/firebase.svg" width="34" alt=""></picture><br><code>&nbsp;Firebase&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/supabase.svg" width="34" alt=""></picture><br><code>&nbsp;Supabase&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/googlecloud.svg" width="34" alt=""></picture><br><code>&nbsp;Google Cloud<br>Platform&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/linux.svg" width="34" alt=""></picture><br><code>&nbsp;Linux&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/bash.svg" width="34" alt=""></picture><br><code>&nbsp;Bash&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/flutter.svg" width="34" alt=""></picture><br><code>&nbsp;Flutter&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/rust.svg" width="34" alt=""></picture><br><code>&nbsp;Rust&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/fastapi.svg" width="34" alt=""></picture><br><code>&nbsp;FastAPI&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/tauri.svg" width="34" alt=""></picture><br><code>&nbsp;Tauri&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/kotlin.svg" width="34" alt=""></picture><br><code>&nbsp;Kotlin&nbsp;</code></td>
-    <td align="center" nowrap><picture><img src="./assets/profile/stack/python.svg" width="34" alt=""></picture><br><code>&nbsp;Python&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/react.svg" width="54" alt=""></picture><br><code>&nbsp;React&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/typescript.svg" width="54" alt=""></picture><br><code>&nbsp;TypeScript&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/express.svg" width="54" alt=""></picture><br><code>&nbsp;Express&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/nodejs.svg" width="54" alt=""></picture><br><code>&nbsp;Node.js&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/nextjs.svg" width="54" alt=""></picture><br><code>&nbsp;Next.js&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/firebase.svg" width="54" alt=""></picture><br><code>&nbsp;Firebase&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/supabase.svg" width="54" alt=""></picture><br><code>&nbsp;Supabase&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/googlecloud.svg" width="54" alt=""></picture><br><code>&nbsp;Google Cloud<br>Platform&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/linux.svg" width="54" alt=""></picture><br><code>&nbsp;Linux&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/bash.svg" width="54" alt=""></picture><br><code>&nbsp;Bash&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/flutter.svg" width="54" alt=""></picture><br><code>&nbsp;Flutter&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/rust.svg" width="54" alt=""></picture><br><code>&nbsp;Rust&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/fastapi.svg" width="54" alt=""></picture><br><code>&nbsp;FastAPI&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/tauri.svg" width="54" alt=""></picture><br><code>&nbsp;Tauri&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/kotlin.svg" width="54" alt=""></picture><br><code>&nbsp;Kotlin&nbsp;</code></td>
+    <td align="center" nowrap><picture><img src="./assets/profile/stack/mono/python.svg" width="54" alt=""></picture><br><code>&nbsp;Python&nbsp;</code></td>
 </tr>
 </table>
 
@@ -90,8 +90,8 @@
   <a href="https://omoide-cam.vercel.app/"><img src="./assets/profile/work/omoide.webp" width="256" alt="Omoide Cam"></a>
 </p>
 <p align="center">
-  <a href="https://roastmy-resume-one.vercel.app/"><img src="./assets/profile/work/roastmyresume.webp" width="256" alt="RoastMyResume"></a>
-  <a href="https://trythocci.app/"><img src="./assets/profile/work/thocci.webp" width="256" alt="Thocci"></a>
+  <a href="https://roastmy-resume-one.vercel.app/"><img src="./assets/profile/work/roastmyresume.webp" width="419" alt="RoastMyResume"></a>
+  <a href="https://trythocci.app/"><img src="./assets/profile/work/thocci-website.webp" width="419" alt="Thocci website preview"></a>
 </p>
 
 <h2 align="center">My contributions</h2>
